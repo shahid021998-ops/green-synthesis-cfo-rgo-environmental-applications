@@ -1,0 +1,7 @@
+material,optical_energy_eV,final_removal_pct,k_app_per_min,run_min
+GO,3.93,63.97,0.0125,110
+rGO,3.23,68.32,0.0144,85
+CFO,4.45,78.99,0.0207,80
+CFO/GO,2.68,85.33,0.0331,110
+CFO/rGO-D,3.24,93.54,0.0410,105
+CFO/rGO-OP,2.98,92.60,0.0262,120
