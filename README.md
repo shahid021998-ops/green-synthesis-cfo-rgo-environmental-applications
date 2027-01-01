@@ -22,11 +22,17 @@ In the first series, the final removal values differed by **0.94 percentage poin
 
 The second series gave substantially lower removal for both materials. The first-series endpoints were measured at different times, and oxide loading changed with the preparation route. These comparisons cannot isolate the effect of the route or establish equivalence. Loss of dye from solution alone does not establish mineralization.
 
+## Data availability
+
+**The data supporting this study are available from Shahid Ali upon reasonable request.** To request the CSV files, please [open a GitHub issue](https://github.com/shahid021998-ops/green-synthesis-cfo-rgo-environmental-applications/issues/new) specifying which data you need. Please keep private contact details out of public issues.
+
+After receiving the files, create a local `data/` folder next to `analyze.py` and place `materials.csv` and `routes.csv` inside it. The figure above can be viewed without these files.
+
 ## Data and scope
 
 `data/routes.csv` contains selected values from Table 4. Processing times and nominal oxide contents are estimates. The first series and apparent rate constants are reported in Table 3. The optical values and run durations are cross-referenced to [the companion study, Table 1](https://doi.org/10.26434/chemrxiv.15015219/v1).
 
-This repository covers the materials and dye-removal comparison. It contains summary observations only. Original spectra, microscopy files and time-resolved measurements are outside this release.
+This repository covers the materials and dye-removal comparison. The chart presents summary observations only. Original spectra, microscopy files and time-resolved measurements are outside this release.
 
 `data/materials.csv` contains six reported endpoints. GO = graphene oxide, rGO = reduced graphene oxide, CFO = cobalt–iron oxide, D = sequential deposition and OP = one-pot. Optical energy is in eV, removal in percent, apparent k in min⁻¹ and duration in minutes.
 
@@ -39,7 +45,7 @@ python -m pip install -r requirements.txt
 python analyze.py
 ```
 
-The script reads only the included CSV summaries and writes `figures/results.svg`. It performs no network requests.
+The script reads the requested CSV summaries from your local folder and writes `figures/results.svg`. It performs no network requests.
 
 ## Citation
 
