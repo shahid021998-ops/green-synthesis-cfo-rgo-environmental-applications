@@ -56,4 +56,4 @@ Shahid Ali and Muhammad Akhyar Farrukh (2026). [ChemRxiv preprint, version 1](ht
 
 Shahid Ali (2025). [Eucalyptus globulus essential oil mediated synthesis and applications of CoO/Fe2O3/rGO nanocomposite](https://doi.org/10.5281/zenodo.25895810). University of Central Punjab, Lahore.
 
-The Zenodo record is public. Faculty reviewing my PhD applications may request confidential access to the full thesis through Zenodo using their institutional email and program name.
+**Full thesis on Zenodo (open access)** · <https://doi.org/10.5281/zenodo.25895810>
