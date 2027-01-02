@@ -50,3 +50,10 @@ The script reads the requested CSV summaries from your local folder and writes `
 ## Citation
 
 Shahid Ali and Muhammad Akhyar Farrukh (2026). [ChemRxiv preprint, version 1](https://doi.org/10.26434/chemrxiv.15015277/v1).
+
+
+## MPhil thesis
+
+Shahid Ali (2025). [Eucalyptus globulus essential oil mediated synthesis and applications of CoO/Fe2O3/rGO nanocomposite](https://doi.org/10.5281/zenodo.25895810). University of Central Punjab, Lahore.
+
+The Zenodo record is public. Faculty reviewing my PhD applications may request confidential access to the full thesis through Zenodo using their institutional email and program name.
